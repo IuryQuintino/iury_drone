@@ -1,0 +1,182 @@
+{
+  "settings": {
+    "brand": "Iury Quintino | Drone & Audiovisual",
+    "slogan": "O extraordinário depende da perspectiva.",
+    "whatsapp": "5528999050461",
+    "instagram": "iuryquintino_drone",
+    "seo_title": "Iury Quintino | Fotografia Aérea, Drone e Audiovisual",
+    "seo_description": "Fotografia aérea e produção audiovisual com Iury Quintino. Conheça projetos, imagens cinematográficas e serviços de filmagem com drone. Solicite seu orçamento."
+  },
+  "site_sections": [
+    {
+      "code": "inicio",
+      "title": "Fotografia aérea & audiovisual",
+      "description": "Fotografia aérea e produção audiovisual para revelar lugares, valorizar projetos e transformar momentos em imagens inesquecíveis.",
+      "published": true,
+      "position": 0
+    },
+    {
+      "code": "sobre",
+      "title": "O mundo visto de uma nova perspectiva.",
+      "description": "Sou Iury Quintino, profissional de fotografia aérea e produção audiovisual. Meu trabalho é revelar perspectivas que passam despercebidas no dia a dia, transformando paisagens, imóveis, eventos e projetos em experiências visuais marcantes.\n\nCom tecnologia, criatividade e atenção aos detalhes, busco produzir imagens que valorizem cada projeto e transmitam sua verdadeira essência.",
+      "published": true,
+      "position": 1
+    },
+    {
+      "code": "servicos",
+      "title": "Imagens que valorizam o seu projeto.",
+      "published": true,
+      "position": 2
+    },
+    {
+      "code": "portfolio",
+      "title": "Cada imagem conta uma história.",
+      "description": "Explore projetos e experiências capturados de uma perspectiva diferente.",
+      "published": true,
+      "position": 3
+    },
+    {
+      "code": "galeria",
+      "title": "Fotografias",
+      "published": true,
+      "position": 4
+    },
+    {
+      "code": "equipamentos",
+      "title": "Tecnologia a favor da criatividade.",
+      "published": true,
+      "position": 5
+    },
+    {
+      "code": "diferenciais",
+      "title": "Mais do que imagens. Uma nova forma de enxergar.",
+      "description": "Perspectivas criativas\nAtenção aos detalhes\nProdução personalizada\nQualidade visual\nPlanejamento de cada captura\nResponsabilidade e segurança nas operações",
+      "published": true,
+      "position": 6
+    },
+    {
+      "code": "depoimentos",
+      "title": "Depoimentos",
+      "published": true,
+      "position": 7
+    },
+    {
+      "code": "instagram",
+      "title": "Acompanhe novas perspectivas.",
+      "published": true,
+      "position": 8
+    },
+    {
+      "code": "contato",
+      "title": "Qual história vamos contar de uma nova perspectiva?",
+      "description": "Conte-me sobre seu projeto e descubra como a fotografia aérea e o audiovisual podem transformar sua ideia em imagens marcantes.",
+      "published": true,
+      "position": 9
+    }
+  ],
+  "categories": [
+    {
+      "title": "Natureza",
+      "position": 0,
+      "published": true
+    },
+    {
+      "title": "Turismo",
+      "position": 1,
+      "published": true
+    },
+    {
+      "title": "Imóveis",
+      "position": 2,
+      "published": true
+    },
+    {
+      "title": "Eventos",
+      "position": 3,
+      "published": true
+    },
+    {
+      "title": "Empresas",
+      "position": 4,
+      "published": true
+    },
+    {
+      "title": "Obras",
+      "position": 5,
+      "published": true
+    },
+    {
+      "title": "Propriedades rurais",
+      "position": 6,
+      "published": true
+    }
+  ],
+  "services": [
+    {
+      "title": "Filmagens aéreas",
+      "description": "Produção de vídeos aéreos com enquadramentos criativos e movimentos cinematográficos.",
+      "position": 0,
+      "published": true,
+      "illustration": 1
+    },
+    {
+      "title": "Fotografia aérea",
+      "description": "Fotografias que destacam paisagens, propriedades, estruturas e ambientes sob perspectivas diferenciadas.",
+      "position": 1,
+      "published": true,
+      "illustration": 2
+    },
+    {
+      "title": "Imóveis e empreendimentos",
+      "description": "Imagens aéreas para valorizar casas, terrenos, condomínios e empreendimentos imobiliários.",
+      "position": 2,
+      "published": false,
+      "illustration": 3
+    },
+    {
+      "title": "Turismo e natureza",
+      "description": "Produção visual para pousadas, hotéis, destinos turísticos e paisagens naturais.",
+      "position": 3,
+      "published": false,
+      "illustration": 4
+    },
+    {
+      "title": "Eventos",
+      "description": "Registros de eventos e celebrações, respeitando as condições de segurança e operação aplicáveis.",
+      "position": 4,
+      "published": false,
+      "illustration": 5
+    },
+    {
+      "title": "Empresas e publicidade",
+      "description": "Conteúdo para empresas, campanhas, redes sociais e vídeos institucionais.",
+      "position": 5,
+      "published": false,
+      "illustration": 6
+    },
+    {
+      "title": "Construção civil",
+      "description": "Registros visuais de obras e acompanhamento fotográfico da evolução de projetos.",
+      "position": 6,
+      "published": false,
+      "illustration": 7
+    },
+    {
+      "title": "Propriedades rurais",
+      "description": "Fotografias e filmagens de fazendas, sítios e áreas de produção.",
+      "position": 7,
+      "published": false,
+      "illustration": 8
+    }
+  ],
+  "equipment": [
+    {
+      "title": "DJI Mini 5 Pro Fly More Combo Plus",
+      "description": "A estabilização da câmera mantém os movimentos suaves. O sensor de uma polegada ajuda a preservar as nuances de luz e cor nas paisagens, e a captação vertical abre espaço para novos enquadramentos.",
+      "features": "Sensor CMOS de 1 polegada\nVídeo em 4K\nCaptação vertical",
+      "illustration": 9,
+      "published": true,
+      "position": 0
+    }
+  ]
+}

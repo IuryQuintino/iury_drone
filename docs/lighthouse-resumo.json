@@ -1,0 +1,43 @@
+{
+  "url": "http://127.0.0.1:3325/",
+  "utc": "2026-12-16T00:37:44.564Z",
+  "version": "13.8.0",
+  "formFactor": "mobile",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": {
+    "largest-contentful-paint": {
+      "title": "Largest Contentful Paint",
+      "score": 1,
+      "value": "1.2 s"
+    },
+    "first-contentful-paint": {
+      "title": "First Contentful Paint",
+      "score": 1,
+      "value": "0.9 s"
+    },
+    "cumulative-layout-shift": {
+      "title": "Cumulative Layout Shift",
+      "score": 1,
+      "value": "0"
+    },
+    "speed-index": {
+      "title": "Speed Index",
+      "score": 1,
+      "value": "0.9 s"
+    },
+    "total-blocking-time": {
+      "title": "Total Blocking Time",
+      "score": 1,
+      "value": "30 ms"
+    },
+    "color-contrast": {
+      "title": "Background and foreground colors have a sufficient contrast ratio",
+      "score": 1
+    }
+  }
+}
